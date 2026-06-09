@@ -2,7 +2,7 @@
 -- WAREHOUSE MANAGEMENT SYSTEM - DATABASE INITIALIZATION
 -- Hệ thống quản lý kho cho cửa hàng tiện lợi
 -- =============================================
-
+SET NAMES utf8mb4;
 DROP DATABASE IF EXISTS QuanLyKho;
 CREATE DATABASE QuanLyKho CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE QuanLyKho;
